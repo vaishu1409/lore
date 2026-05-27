@@ -1,0 +1,8 @@
+{
+  "name": "Lore",
+  "description": "A sophisticated tool for decoding Gen Z internet slang, memes, and digital culture using high-level AI context analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
