@@ -1,20 +1,85 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# LORE
 
-# Run and deploy your AI Studio app
+LORE is an AI-powered cultural decoding platform that helps users understand Gen Z internet slang, memes, trends, abbreviations, and online references through contextual AI analysis.
 
-This contains everything you need to run your app locally.
+Instead of offering simple dictionary-style definitions, LORE interprets tone, irony, meme culture, and platform-specific language to explain what online content actually means in context.
 
-View your app in AI Studio: https://ai.studio/apps/3fb08c2e-3a8e-4a1e-be08-4d42a7760c64
+## Features
 
-## Run Locally
+* AI-powered Gen Z slang decoding
+* Meme and internet culture interpretation
+* Contextual tone analysis
+* Real-time conversational explanations
+* Modern web interface
+* Fast responses powered by Gemini API
 
-**Prerequisites:**  Node.js
+## Built With
 
+* Google AI Studio
+* Gemini API
+* Gemini 2.0 Flash
+* JavaScript
+* React
+* HTML/CSS
+* Vite
+* Vercel
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## How It Works
+
+Users can input:
+
+* slang terms
+* social media captions
+* comment sections
+* abbreviations
+* meme references
+* online conversations
+
+LORE analyzes the cultural and linguistic context behind the input and generates a detailed explanation of its meaning, tone, and relevance within internet culture.
+
+## Inspiration
+
+Internet culture evolves faster than traditional search engines and dictionaries can keep up with. LORE was created to bridge the communication gap between online communities and generations by building a tool that understands digital language contextually rather than literally.
+
+## Future Plans
+
+* Meme image analysis
+* TikTok and Reddit-specific decoding
+* Screenshot interpretation
+* Real-time trend tracking
+* Personalized culture feeds
+* Multimodal AI support
+
+## Running Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/lore-ai.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file:
+
+```env
+VITE_GEMINI_API_KEY=your_api_key
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## Deployment
+
+LORE is deployed using Vercel.
+
+## License
+
+MIT License
